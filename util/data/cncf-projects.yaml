@@ -89,7 +89,7 @@ repositories:
   - owner: dragonflyoss
     repo: dragonfly
     name: Dragonfly
-    category: ml-platform
+    category: registry
     project_status: graduated
     accepted_date: "2018-11-13"
   - owner: envoyproxy
@@ -119,7 +119,7 @@ repositories:
   - owner: fluxcd
     repo: flux2
     name: Flux
-    category: ci-cd
+    category: gitops
     project_status: graduated
     accepted_date: "2019-07-15"
   - owner: goharbor
@@ -473,7 +473,7 @@ repositories:
   - owner: tektoncd
     repo: pipeline
     name: Tekton
-    category: ci-cd
+    category: gitops
     project_status: incubating
     accepted_date: "2026-03-13"
   - owner: thanos-io
@@ -650,7 +650,7 @@ repositories:
     category: orchestration
     project_status: sandbox
     accepted_date: "2022-06-17"
-  - owner: containers
+  - owner: composefs
     repo: composefs
     name: composefs
     category: container-runtime
@@ -719,7 +719,7 @@ repositories:
   - owner: distribution
     repo: distribution
     name: Distribution
-    category: registry
+    category: ml-platform
     project_status: sandbox
     accepted_date: "2021-01-26"
   - owner: drasi-project
@@ -1157,13 +1157,13 @@ repositories:
   - owner: open-gitops
     repo: project
     name: OpenGitOps
-    category: ci-cd
+    category: gitops
     project_status: sandbox
     accepted_date: "2021-01-26"
   - owner: openchoreo
     repo: openchoreo
     name: OpenRiti (formerly OpenChoreo)
-    category: ci-cd
+    category: gitops
     project_status: sandbox
     accepted_date: "2026-01-06"
   - owner: openrl-dev
@@ -1247,7 +1247,7 @@ repositories:
   - owner: podman-container-tools
     repo: podman
     name: Podman Container Tools
-    category: container-runtime
+    category: ml-platform
     project_status: sandbox
     accepted_date: "2025-01-21"
   - owner: podman-desktop
@@ -1274,7 +1274,7 @@ repositories:
     category: build
     project_status: sandbox
     accepted_date: "2024-04-16"
-  - owner: ratify-project
+  - owner: notaryproject
     repo: ratify
     name: Ratify
     category: security
@@ -1439,7 +1439,7 @@ repositories:
   - owner: werf
     repo: werf
     name: werf
-    category: gitops
+    category: ci-cd
     project_status: sandbox
     accepted_date: "2022-12-13"
   - owner: xregistry
